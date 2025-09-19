@@ -29,7 +29,7 @@ export default function Home() {
           <SocialLink>Instagram</SocialLink>
         </div>
       </div>
-      <div className="attribution">
+      <div className="pt-4 attribution">
         Challenge by{" "}
         <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
           Frontend Mentor
